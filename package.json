@@ -1,6 +1,6 @@
 {
   "name": "@striderlabs/mcp-hertz",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Model Context Protocol connector for Hertz car rental",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -23,7 +23,15 @@
     "typescript": "^5.0.0",
     "ts-node": "^10.9.0"
   },
-  "files": ["dist/", "README.md"],
-  "keywords": ["mcp", "hertz", "car-rental", "model-context-protocol"],
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "hertz",
+    "car-rental",
+    "model-context-protocol"
+  ],
   "license": "MIT"
 }
